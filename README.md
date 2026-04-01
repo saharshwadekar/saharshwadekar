@@ -1,44 +1,76 @@
 ![GithubBackgournd](https://github.com/saharshwadekar/saharshwadekar/assets/99036174/66acab80-6ba6-4ac8-b9ed-f8a117e1f605)
 ```cpp
-class AboutMe
+#include <iostream>
+#include <vector>
+#include <map>
+using namespace std;
+
+class SaharshWadekar
 {
-    private:
-        string MyName;
-        int MyAge;
-        map<string, string> contactMe;
+private:
+    string role;
+    vector<string> coreDomains;
+    map<string, string> contact;
 
-    public:
-        AboutMe(string name = "Saharsh Wadekar" , int age = 22): MyName(name), MyAge(age) {}
-        virtual ~AboutMe() {}
+public:
+    SaharshWadekar()
+    {
+        role = "Software Engineer | Full-Stack & Salesforce Developer";
 
-        void greetEveryOne(void)
-        {
-            string greetingMSG = "Very Warm WELCOME TO MY LOBBY.";
-            cout << greetingMSG << endl;
-        }
+        coreDomains = {
+            "AI-Augmented Development",
+            "Full-Stack Engineering",
+            "Salesforce Backend Systems",
+            "Scalable API Design",
+            "Distributed Systems"
+        };
 
-        vector<vector<string>> getMyPreciousSkills(void){
-            vector<string> languages       = {"C", "C++", "PHP", "Python"};
-            vector<string> webTechnologies = {"HTML5", "CSS3", "NextJS"};
-            vector<string> dataScienceTool = {"NumPy", "Pandas", "Matplotlib", "Tensorflow"};
-            vector<string> currentFocus    = {"Machine Learning", "Web Development", "Application Developer"};
+        contact["LinkedIn"] = "https://linkedin.com/in/saharshwadekar";
+        contact["GitHub"]   = "https://github.com/saharshwadekar";
+        contact["Email"]    = "mailto:saharshwadekar@gmail.com";
+    }
 
-            return {languages, webTechnologies, dataScienceTool, currentFocus};
-        }
+    void introduction()
+    {
+        cout << "Hi, I'm Saharsh Wadekar 👋" << endl;
+        cout << role << endl << endl;
+    }
 
-        map<string,string> ContactMe(void)
-        {
-            contactMe["Twitter"]  = "https://twitter.com/saharshwadekar/";
-            contactMe["LinkedIn"] = "https://linkedin.com/saharshwadekar/";
-            contactMe["Github"]   = "https://github.com/saharshwadekar/";
-            contactMe["Mail"]     = "saharshwadekar@gmail.com";
+    void currentWork()
+    {
+        cout << "🚀 Currently Working On:" << endl;
+        cout << "- AI-driven organizational product (Next.js + .NET + LLMs)" << endl;
+        cout << "- Salesforce backend systems (Apex + LWC)" << endl;
+        cout << "- Scalable mobile applications using React Native" << endl << endl;
+    }
 
-            return contactMe;
-        }
+    vector<string> techStack()
+    {
+        return {
+            "JavaScript (ES6+)", "TypeScript", "Python",
+            "Next.js", "React Native", ".NET",
+            "Salesforce Apex", "LWC",
+            "TensorFlow", "REST/SOAP APIs",
+            "PostgreSQL", "MySQL"
+        };
+    }
 
-        string getMyFutureGoal(void){
-            return "Striving to embrace the limitless possibilities of technology, I aim to be at the forefront of innovation, shaping a future where the only constant is boundless progress.";
-        }
+    void highlights()
+    {
+        cout << "💡 Highlights:" << endl;
+        cout << "- Improved system performance by ~90% using AI-augmented SDLC" << endl;
+        cout << "- Built onboarding workflows for 150+ distributors" << endl;
+        cout << "- Developed ML model with 96% prediction accuracy" << endl << endl;
+    }
 
+    map<string, string> getContact()
+    {
+        return contact;
+    }
+
+    string mindset()
+    {
+        return "Building scalable systems, solving real-world problems, and leveraging AI to accelerate development.";
+    }
 };
 ```
