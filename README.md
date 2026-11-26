@@ -1,4 +1,6 @@
-[![Saharsh Wadekar, full stack engineer in Pune. Two cursors pair on an offline field visit. Open the portfolio.](https://raw.githubusercontent.com/saharshwadekar/saharshwadekar/main/contents/pair-session.svg)](https://portfolio-saharsh12.vercel.app)
+[![Saharsh Wadekar, full stack engineer in Pune. Two cursors pair on an offline field visit. Launch the interactive Field Studies hero.](https://raw.githubusercontent.com/saharshwadekar/saharshwadekar/main/contents/pair-session.svg)](https://portfolio-saharsh12.vercel.app/field-studies.html)
+
+**[Play Field Studies · mouse or keyboard ↗](https://portfolio-saharsh12.vercel.app/field-studies.html)**
 
 **[Open my desktop ↗](https://portfolio-saharsh12.vercel.app)**　·　[Play Relay Zero 🎮](https://portfolio-saharsh12.vercel.app/arcade/relay-zero)　·　[Résumé ↗](https://portfolio-saharsh12.vercel.app/resume/SaharshWadekar.pdf)
 
