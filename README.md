@@ -1,48 +1,49 @@
-<h1 align="center">Hey, I’m Saharsh Wadekar 👋</h1>
+[![Saharsh Wadekar, full stack engineer in Pune. Two cursors pair on an offline field visit. Open the portfolio.](https://raw.githubusercontent.com/saharshwadekar/saharshwadekar/main/contents/pair-session.svg)](https://portfolio-saharsh12.vercel.app)
 
-<p align="center">
-  <strong>Software Engineer · Full-stack, mobile & Salesforce</strong><br>
-  Building useful products at <a href="https://www.dealermatix.com/">DealerMatix</a> · Pune, India · Open to relocation
-</p>
+**[Open my desktop ↗](https://portfolio-saharsh12.vercel.app)**　·　[Play Relay Zero 🎮](https://portfolio-saharsh12.vercel.app/arcade/relay-zero)　·　[Résumé ↗](https://portfolio-saharsh12.vercel.app/resume/SaharshWadekar.pdf)
 
-<p align="center">
-  <a href="https://portfolio-saharsh12.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit%20my%20work-111827?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/saharshwadekar"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Let’s%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:saharshwadekar@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
+A sales rep can lose signal halfway through a visit. Their check-in still needs to count. At **DealerMatix**, I build the React Native screens and Salesforce services behind moments like that. Our field app serves **3,000+ people a day** across four brands.
+
+## Inside the build
+
+<details open>
+<summary><b>📂 Field visits · What happens when the signal drops?</b></summary>
+
+The phone captures the rep’s selfie and GPS location during the visit. Apex verifies the check-in once it reaches Salesforce. I worked on both sides and helped ship the app on iOS and Android.
+
+[Explore DealerMatix DMS ↗](https://portfolio-saharsh12.vercel.app/work/dealermatix-dms)
+
+</details>
+
+<details>
+<summary><b>📂 Xmatix · One record, two people editing it</b></summary>
+
+When a mobile edit is waiting to sync, I overlay only the fields that person changed. The rest of the record can still pick up fresh data. I also built the web bank reconciliation workflow and brought Item 360 to mobile with Expo.
+
+[Explore Xmatix ↗](https://portfolio-saharsh12.vercel.app/work/xmatix)
+
+</details>
+
+<details>
+<summary><b>📂 Side projects · A train clock and a spreadsheet shortcut</b></summary>
+
+My unofficial IRCTC extension estimates the difference between the browser clock and the server clock, then shows the uncertainty beside the countdown. My Excel add-in turns a sheet of opportunities into Salesforce quotes in one bulk request.
+
+[IRCTC Ticket Helper](https://github.com/saharshwadekar/IRCTC) · [Excel to Salesforce](https://github.com/saharshwadekar/ExcelToSalesforce)
+
+</details>
+
+<details>
+<summary><b>📂 Radar lab · Can 13 frames predict the next one?</b></summary>
+
+For my cloud dynamics research, we trained a ConvLSTM on sequences of Doppler radar sweeps to predict the next frame. I co-authored the resulting paper at IEEE InGARSS 2025.
+
+[Read the paper ↗](https://ieeexplore.ieee.org/document/11583853)
+
+</details>
 
 ---
 
-I build production software across **React Native, Next.js, .NET and Salesforce**—from the mobile experience people use in the field to the workflows and services behind it. My work supports **3,000+ daily users** across multiple enterprise brands.
+**Away from the keyboard** — usually at another keyboard 🎹, or out on a trail. Sar Pass is a favourite.
 
-### Selected work
-
-| Project | What I built |
-| --- | --- |
-| [**DealerMatix DMS**](https://portfolio-saharsh12.vercel.app/work/dealermatix-dms) | A multi-tenant field-sales app for iOS and Android. Worked across React Native features and Salesforce Apex services for incentives, orders and verified check-ins. **3,000+ daily users · 4 brands in production** |
-| [**Xmatix**](https://portfolio-saharsh12.vercel.app/work/xmatix) | Metadata-driven business workflows across web and mobile, with Next.js, Expo and .NET. Built modules including bank reconciliation, inventory, product configuration and mobile workflows. **Live at 3+ enterprise clients** |
-| [**IRCTC Ticket Helper**](https://github.com/saharshwadekar/IRCTC) | An unofficial Chrome extension that streamlines form filling and adds a server-synced Tatkal countdown, with safeguards that leave booking decisions to the user. |
-| [**Excel to Salesforce**](https://github.com/saharshwadekar/ExcelToSalesforce) | An Excel add-in and Apex REST endpoint for creating Salesforce quotes from spreadsheet data. |
-
-<p align="center">
-  <a href="https://portfolio-saharsh12.vercel.app">More projects, case studies & résumé →</a>
-</p>
-
-### What I work with
-
-**Web & mobile** · React Native, Expo, Next.js, React, TypeScript  
-**Backend & integrations** · .NET, C#, REST/SOAP, MuleSoft, PostgreSQL, MySQL  
-**Salesforce** · Apex, LWC, Flows, Triggers, integrations and test automation  
-**Tools** · Git, Postman, Xcode, AWS
-
-### A little beyond product engineering
-
-Co-author of [*Cloud Dynamics Modeling for Meteorological Predictions*](https://ieeexplore.ieee.org/document/11583853), published at **IEEE InGARSS 2025**. I also graduated with the **highest CGPA in my department** (9.35/10).
-
-Away from the editor: piano, mountain trails, and building small things just to see if they can be made better.
-
----
-
-<p align="center">
-  <sub>Interested in thoughtful engineering, cross-platform products, and solving real-world problems. Feel free to reach out.</sub>
-</p>
+[LinkedIn](https://www.linkedin.com/in/saharshwadekar) · [Email me](mailto:saharshwadekar@gmail.com)
