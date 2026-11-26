@@ -1,0 +1,47 @@
+name: Refresh typing activity
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-activity
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public events and refresh the activity line
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api 'users/saharshwadekar/events/public?per_page=100' > "$RUNNER_TEMP/events.json"
+          python3 - <<'PY'
+          import json, os, re
+          from pathlib import Path
+          from urllib.parse import quote_plus
+          events = json.loads((Path(os.environ["RUNNER_TEMP"]) / "events.json").read_text())
+          actions = {"PushEvent": "Pushed code to", "PullRequestEvent": "Worked on a pull request in", "ReleaseEvent": "Published a release in", "IssuesEvent": "Updated an issue in"}
+          lines = []
+          for event in events:
+              action = actions.get(event["type"])
+              if action:
+                  line = f'{event["created_at"][:10]} · {action} {event["repo"]["name"].split("/")[-1]}'
+                  if line not in lines:
+                      lines.append(line)
+              if len(lines) == 3:
+                  break
+          if lines:
+              url = "https://readme-typing-svg.demolab.com?font=monospace&size=16&duration=2500&pause=1200&color=538A77&width=660&lines=" + ";".join(quote_plus(line) for line in lines)
+              block = "<!-- activity:start -->\n![Recent public activity](" + url + ")\n<!-- activity:end -->"
+              path = Path("README.md")
+              path.write_text(re.sub(r"<!-- activity:start -->.*?<!-- activity:end -->", lambda _: block, path.read_text(), flags=re.S))
+          PY
+          if ! git diff --quiet -- README.md; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add README.md
+            git commit -m 'Refresh public activity feed'
+            git push
+          fi

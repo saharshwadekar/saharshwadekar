@@ -37,8 +37,8 @@ const saharsh = {
 
 ## GitHub activity
 
-![Three selected commits from my public repositories, October–November 2026](assets/activity.svg)
-
-[Portfolio commit](https://github.com/saharshwadekar/Portfolio/commit/43b8478675a5c418ca33343029be2069b90c306b) · [pinreach commit](https://github.com/saharshwadekar/pinreach/commit/8db1b1b8222d87ae1cfa96292d84b11ad85d9711) · [ExcelToSalesforce commit](https://github.com/saharshwadekar/ExcelToSalesforce/commit/2998224d0430a456901b99d60bee451134f9bdbf)
+<!-- activity:start -->
+![Recent public activity](https://readme-typing-svg.demolab.com?font=monospace&size=16&duration=2500&pause=1200&color=538A77&width=660&lines=Portfolio+%C2%B7+Polished+case+studies+and+arcade+previews;pinreach+%C2%B7+Added+delivery+coverage+checks;ExcelToSalesforce+%C2%B7+Updated+the+README)
+<!-- activity:end -->
 
 <img src="assets/divider.svg" width="100%" alt="">
