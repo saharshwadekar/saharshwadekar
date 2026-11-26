@@ -1,6 +1,6 @@
 <img src="./contents/pair-session.svg" width="100%" alt="Saharsh Wadekar, full stack engineer in Pune. Two animated cursors write and review an offline check-in." />
 
-[Portfolio](https://portfolio-saharsh12.vercel.app/)　·　[Résumé](https://portfolio-saharsh12.vercel.app/resume/SaharshWadekar.pdf)　·　[LinkedIn](https://www.linkedin.com/in/saharshwadekar)　·　[Email](mailto:saharshwadekar@gmail.com)
+[Portfolio](https://saharshwadekar.vercel.app/)　·　[Résumé](https://saharshwadekar.vercel.app/resume/SaharshWadekar.pdf)　·　[LinkedIn](https://www.linkedin.com/in/saharshwadekar)　·　[Email](mailto:saharshwadekar@gmail.com)
 
 I’m **Saharsh**, a software engineer at **DealerMatix** in Pune. I build the mobile screens sales reps take into the field and the services that keep their orders, visits and inventory in sync.
 
