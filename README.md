@@ -1,45 +1,46 @@
-<img src="./contents/pair-session.svg" width="100%" alt="Saharsh Wadekar, full stack engineer in Pune. Two animated cursors write and review an offline check-in." />
+![Saharsh Wadekar’s animated windmill and technology stack](assets/banner.svg)
 
-[Portfolio](https://saharshwadekar.vercel.app/)　·　[Résumé](https://saharshwadekar.vercel.app/resume/SaharshWadekar.pdf)　·　[LinkedIn](https://www.linkedin.com/in/saharshwadekar)　·　[Email](mailto:saharshwadekar@gmail.com)
+**I build mobile apps for the field and the systems that keep them in sync.**
 
-I’m **Saharsh**, a software engineer at **DealerMatix** in Pune. I build the mobile screens sales reps take into the field and the services that keep their orders, visits and inventory in sync.
+[**Visit my portfolio ↗**](https://saharshwadekar.vercel.app/)　·　[Résumé](https://saharshwadekar.vercel.app/resume/SaharshWadekar.pdf)　·　[LinkedIn](https://www.linkedin.com/in/saharshwadekar)　·　[Email](mailto:saharshwadekar@gmail.com)
 
-## Engineering notebook
+![Typing introduction](https://readme-typing-svg.demolab.com?font=monospace&size=16&color=538A77&width=570&lines=Writing+offline+workflows+for+field+teams.;Connecting+React+Native+to+Salesforce.)
 
-<details open>
-<summary><strong>📱 How do you check in when the phone has no signal?</strong></summary>
+```js
+const saharsh = {
+  team: "DealerMatix",
+  building: ["Offline field visits", "Inventory and reconciliation tools"],
+  portfolio: "https://saharshwadekar.vercel.app",
+  awayFromKeyboard: ["Piano", "Mountain trails"]
+};
+```
 
-On DealerMatix DMS, a rep can capture a selfie and GPS location during a visit. The phone holds the check-in until it can reach Salesforce, where Apex verifies it. I worked on both sides of that flow in an app used by **3,000+ people daily across four brands**.
+<img src="assets/divider.svg" width="100%" alt="">
 
-<code>React Native</code>　<code>Salesforce Apex</code>　<code>iOS + Android</code>
+## Selected work
+
+| Project | What I built |
+| --- | --- |
+| [DealerMatix DMS](https://saharshwadekar.vercel.app/work/dealermatix-dms) | Offline check-ins and Apex services for a React Native app serving 3,000+ daily users. |
+| [Xmatix](https://saharshwadekar.vercel.app/work/xmatix) | A bank reconciliation panel on the web and inventory workflows on mobile. |
+| [Excel to Salesforce](https://github.com/saharshwadekar/ExcelToSalesforce) | An Excel ribbon action that creates Salesforce quotes in one bulk request. |
+
+**Research** · I co-authored a paper on predicting the next Doppler radar frame from thirteen earlier sweeps. [IEEE InGARSS 2025 ↗](https://ieeexplore.ieee.org/document/11583853)
+
+<details><summary><b>Inside my toolkit</b></summary>
+
+**Web and mobile** · React Native, Expo, Next.js, React, TypeScript, Tailwind CSS  
+**Services and data** · C#, .NET, Apex, Lightning Web Components, PostgreSQL, MySQL  
+**Research** · Python, TensorFlow, Keras, ConvLSTM
 
 </details>
 
-<details>
-<summary><strong>🧩 What if someone edits the same record while you’re offline?</strong></summary>
+<details><summary><b>GitHub activity</b></summary>
 
-In Xmatix, I made the mobile app overlay only the fields touched by a pending edit. A rep can see their own unsynced change while the rest of the record picks up fresh data. On the web side, I built the reconciliation panel that pairs bank statement lines with ledger records.
-
-<code>Expo</code>　<code>Next.js</code>　<code>TypeScript</code>　<code>.NET</code>
-
-</details>
-
-<details>
-<summary><strong>🌧️ Can thirteen radar frames predict the fourteenth?</strong></summary>
-
-For our cloud dynamics research, we trained a ConvLSTM on sequences of Doppler radar sweeps. Given thirteen frames of reflectivity, velocity and total power, the model predicts the next frame. We published the work at IEEE InGARSS 2025.
-
-[Read our paper ↗](https://ieeexplore.ieee.org/document/11583853)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=saharshwadekar&show_icons=true&hide_border=true)
+![Languages in public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=saharshwadekar&layout=compact)
+![Contribution streak](https://streak-stats.demolab.com/?user=saharshwadekar)
 
 </details>
 
-## On my workbench
-
-| Project | One detail I like |
-| :--- | :--- |
-| [IRCTC Ticket Helper](https://github.com/saharshwadekar/IRCTC) | The countdown shows its timing uncertainty alongside the estimated server time. |
-| [Excel to Salesforce](https://github.com/saharshwadekar/ExcelToSalesforce) | A sales team can turn a sheet of opportunities into quotes with one bulk request from the Excel ribbon. |
-
----
-
-Away from the editor, I play piano and trek. A favourite so far is **Sar Pass** in Himachal.
+<img src="assets/divider.svg" width="100%" alt="">
