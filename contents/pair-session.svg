@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" role="img" aria-labelledby="title"><title id="title">Saharsh Wadekar’s collaborative editor. Two animated pointers write an offline check-in and review the copy.</title>
+<style>
+.writer{animation:type 10s infinite}.Saharsh{animation:code 10s infinite}.Editor{animation:edit 10s infinite}.review{animation:review 10s infinite}
+@keyframes type{0%,12%{width:0}42%,100%{width:570px}}
+@keyframes code{0%,100%{transform:translate(320px,-43px)}12%{transform:translate(0,0)}42%,62%{transform:translate(406px,0)}78%{transform:translate(430px,35px)}}
+@keyframes edit{0%,100%{transform:translate(180px,15px)}45%{transform:translate(165px,-20px)}60%,80%{transform:translate(0,0)}}
+@keyframes review{0%,50%{opacity:0}65%,95%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.writer,.Saharsh,.Editor,.review{animation:none}}
+</style>
+<defs><clipPath id="typing"><rect class="writer" x="103" y="209" width="570" height="35"/></clipPath><linearGradient id="bg"><stop stop-color="#10191e"/><stop offset="1" stop-color="#182134"/></linearGradient></defs>
+<rect width="920" height="370" rx="18" fill="url(#bg)"/><g font-family="monospace"><g fill="#aabbc9" font-size="15"><text x="32" y="36">SW / WORKSPACE</text><text x="884" y="36" text-anchor="end">PUNE · INDIA</text></g>
+<text x="30" y="103" font-family="system-ui,sans-serif" font-size="55" font-weight="700" fill="#f3f7f7">Saharsh Wadekar</text>
+<text x="34" y="137" fill="#a2e6cf" font-size="19">Full stack engineer</text>
+<path d="M32 157h856" stroke="#455362"/><text x="38" y="189" fill="#93a5b7" font-size="16">field-visit.ts</text>
+<g fill="#738899" font-size="20"><text x="46" y="237">01</text><text x="46" y="277">02</text></g>
+<text x="103" y="237" font-size="22" fill="#d3c2ff" clip-path="url(#typing)">await visits.saveOffline(checkIn);</text>
+<text x="103" y="277" font-size="21" class="review" fill="#a2e6cf">// Saved. Sync when back online.</text>
+<g transform="translate(104 240)"><g class="Saharsh"><path d="M0 0L6 22l4-8 10-2Z" fill="#bda8ff" stroke="#111827" stroke-width="2"/><rect x="14" y="15" width="83" height="25" rx="6" fill="#bda8ff"/><text x="23" y="33" fill="#101720" font-size="15" font-weight="bold">Saharsh</text></g></g><g transform="translate(507 278)"><g class="Editor"><path d="M0 0L6 22l4-8 10-2Z" fill="#87e8bf" stroke="#111827" stroke-width="2"/><rect x="14" y="15" width="72" height="25" rx="6" fill="#87e8bf"/><text x="23" y="33" fill="#101720" font-size="15" font-weight="bold">Editor</text></g></g>
+<path d="M32 326h856" stroke="#455362"/><text x="33" y="352" fill="#aabbc9" font-size="15">⑂ main</text><text x="884" y="352" text-anchor="end" fill="#aabbc9" font-size="15">2 collaborators</text></g></svg>
