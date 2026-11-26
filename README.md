@@ -1,51 +1,45 @@
-[![Saharsh Wadekar, full stack engineer in Pune. Two cursors pair on an offline field visit. Launch the interactive Field Studies hero.](https://raw.githubusercontent.com/saharshwadekar/saharshwadekar/main/contents/pair-session.svg)](https://raw.githack.com/saharshwadekar/saharshwadekar/39afcaad6526e7e4a49ed312eccd680e2a13013a/contents/field-studies.html)
+<img src="./contents/pair-session.svg" width="100%" alt="Saharsh Wadekar, full stack engineer in Pune. Two animated cursors write and review an offline check-in." />
 
-**[Play Field Studies · mouse or keyboard ↗](https://raw.githack.com/saharshwadekar/saharshwadekar/39afcaad6526e7e4a49ed312eccd680e2a13013a/contents/field-studies.html)**
+[Portfolio](https://portfolio-mocha-six-23.vercel.app/)　·　[Résumé](https://portfolio-mocha-six-23.vercel.app/resume/SaharshWadekar.pdf)　·　[LinkedIn](https://www.linkedin.com/in/saharshwadekar)　·　[Email](mailto:saharshwadekar@gmail.com)
 
-**[Open my desktop ↗](https://portfolio-mocha-six-23.vercel.app)**　·　[Play Relay Zero 🎮](https://portfolio-mocha-six-23.vercel.app/arcade/relay-zero)　·　[Résumé ↗](https://portfolio-mocha-six-23.vercel.app/resume/SaharshWadekar.pdf)
+I’m **Saharsh**, a software engineer at **DealerMatix** in Pune. I build the mobile screens sales reps take into the field and the services that keep their orders, visits and inventory in sync.
 
-A sales rep can lose signal halfway through a visit. Their check-in still needs to count. At **DealerMatix**, I build the React Native screens and Salesforce services behind moments like that. Our field app serves **3,000+ people a day** across four brands.
-
-## Inside the build
+## Engineering notebook
 
 <details open>
-<summary><b>📂 Field visits · What happens when the signal drops?</b></summary>
+<summary><strong>📱 How do you check in when the phone has no signal?</strong></summary>
 
-The phone captures the rep’s selfie and GPS location during the visit. Apex verifies the check-in once it reaches Salesforce. I worked on both sides and helped ship the app on iOS and Android.
+On DealerMatix DMS, a rep can capture a selfie and GPS location during a visit. The phone holds the check-in until it can reach Salesforce, where Apex verifies it. I worked on both sides of that flow in an app used by **3,000+ people daily across four brands**.
 
-[Explore DealerMatix DMS ↗](https://portfolio-mocha-six-23.vercel.app/work/dealermatix-dms)
-
-</details>
-
-<details>
-<summary><b>📂 Xmatix · One record, two people editing it</b></summary>
-
-When a mobile edit is waiting to sync, I overlay only the fields that person changed. The rest of the record can still pick up fresh data. I also built the web bank reconciliation workflow and brought Item 360 to mobile with Expo.
-
-[Explore Xmatix ↗](https://portfolio-mocha-six-23.vercel.app/work/xmatix)
+<code>React Native</code>　<code>Salesforce Apex</code>　<code>iOS + Android</code>
 
 </details>
 
 <details>
-<summary><b>📂 Side projects · A train clock and a spreadsheet shortcut</b></summary>
+<summary><strong>🧩 What if someone edits the same record while you’re offline?</strong></summary>
 
-My unofficial IRCTC extension estimates the difference between the browser clock and the server clock, then shows the uncertainty beside the countdown. My Excel add-in turns a sheet of opportunities into Salesforce quotes in one bulk request.
+In Xmatix, I made the mobile app overlay only the fields touched by a pending edit. A rep can see their own unsynced change while the rest of the record picks up fresh data. On the web side, I built the reconciliation panel that pairs bank statement lines with ledger records.
 
-[IRCTC Ticket Helper](https://github.com/saharshwadekar/IRCTC) · [Excel to Salesforce](https://github.com/saharshwadekar/ExcelToSalesforce)
+<code>Expo</code>　<code>Next.js</code>　<code>TypeScript</code>　<code>.NET</code>
 
 </details>
 
 <details>
-<summary><b>📂 Radar lab · Can 13 frames predict the next one?</b></summary>
+<summary><strong>🌧️ Can thirteen radar frames predict the fourteenth?</strong></summary>
 
-For my cloud dynamics research, we trained a ConvLSTM on sequences of Doppler radar sweeps to predict the next frame. I co-authored the resulting paper at IEEE InGARSS 2025.
+For our cloud dynamics research, we trained a ConvLSTM on sequences of Doppler radar sweeps. Given thirteen frames of reflectivity, velocity and total power, the model predicts the next frame. We published the work at IEEE InGARSS 2025.
 
-[Read the paper ↗](https://ieeexplore.ieee.org/document/11583853)
+[Read our paper ↗](https://ieeexplore.ieee.org/document/11583853)
 
 </details>
+
+## On my workbench
+
+| Project | One detail I like |
+| :--- | :--- |
+| [IRCTC Ticket Helper](https://github.com/saharshwadekar/IRCTC) | The countdown shows its timing uncertainty alongside the estimated server time. |
+| [Excel to Salesforce](https://github.com/saharshwadekar/ExcelToSalesforce) | A sales team can turn a sheet of opportunities into quotes with one bulk request from the Excel ribbon. |
 
 ---
 
-**Away from the keyboard** — usually at another keyboard 🎹, or out on a trail. Sar Pass is a favourite.
-
-[LinkedIn](https://www.linkedin.com/in/saharshwadekar) · [Email me](mailto:saharshwadekar@gmail.com)
+Away from the editor, I play piano and trek. A favourite so far is **Sar Pass** in Himachal.
