@@ -1,8 +1,8 @@
-[![Saharsh Wadekar, full stack engineer in Pune. Two cursors pair on an offline field visit. Launch the interactive Field Studies hero.](https://raw.githubusercontent.com/saharshwadekar/saharshwadekar/main/contents/pair-session.svg)](https://portfolio-saharsh12.vercel.app/field-studies.html)
+[![Saharsh Wadekar, full stack engineer in Pune. Two cursors pair on an offline field visit. Launch the interactive Field Studies hero.](https://raw.githubusercontent.com/saharshwadekar/saharshwadekar/main/contents/pair-session.svg)](https://raw.githack.com/saharshwadekar/saharshwadekar/39afcaad6526e7e4a49ed312eccd680e2a13013a/contents/field-studies.html)
 
-**[Play Field Studies · mouse or keyboard ↗](https://portfolio-saharsh12.vercel.app/field-studies.html)**
+**[Play Field Studies · mouse or keyboard ↗](https://raw.githack.com/saharshwadekar/saharshwadekar/39afcaad6526e7e4a49ed312eccd680e2a13013a/contents/field-studies.html)**
 
-**[Open my desktop ↗](https://portfolio-saharsh12.vercel.app)**　·　[Play Relay Zero 🎮](https://portfolio-saharsh12.vercel.app/arcade/relay-zero)　·　[Résumé ↗](https://portfolio-saharsh12.vercel.app/resume/SaharshWadekar.pdf)
+**[Open my desktop ↗](https://portfolio-mocha-six-23.vercel.app)**　·　[Play Relay Zero 🎮](https://portfolio-mocha-six-23.vercel.app/arcade/relay-zero)　·　[Résumé ↗](https://portfolio-mocha-six-23.vercel.app/resume/SaharshWadekar.pdf)
 
 A sales rep can lose signal halfway through a visit. Their check-in still needs to count. At **DealerMatix**, I build the React Native screens and Salesforce services behind moments like that. Our field app serves **3,000+ people a day** across four brands.
 
@@ -13,7 +13,7 @@ A sales rep can lose signal halfway through a visit. Their check-in still needs 
 
 The phone captures the rep’s selfie and GPS location during the visit. Apex verifies the check-in once it reaches Salesforce. I worked on both sides and helped ship the app on iOS and Android.
 
-[Explore DealerMatix DMS ↗](https://portfolio-saharsh12.vercel.app/work/dealermatix-dms)
+[Explore DealerMatix DMS ↗](https://portfolio-mocha-six-23.vercel.app/work/dealermatix-dms)
 
 </details>
 
@@ -22,7 +22,7 @@ The phone captures the rep’s selfie and GPS location during the visit. Apex ve
 
 When a mobile edit is waiting to sync, I overlay only the fields that person changed. The rest of the record can still pick up fresh data. I also built the web bank reconciliation workflow and brought Item 360 to mobile with Expo.
 
-[Explore Xmatix ↗](https://portfolio-saharsh12.vercel.app/work/xmatix)
+[Explore Xmatix ↗](https://portfolio-mocha-six-23.vercel.app/work/xmatix)
 
 </details>
 
