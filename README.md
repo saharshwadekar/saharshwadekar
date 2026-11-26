@@ -35,12 +35,10 @@ const saharsh = {
 
 </details>
 
-<details><summary><b>GitHub activity</b></summary>
+## GitHub activity
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=saharshwadekar&show_icons=true&hide_border=true)
-![Languages in public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=saharshwadekar&layout=compact)
-![Contribution streak](https://streak-stats.demolab.com/?user=saharshwadekar)
+![Three selected commits from my public repositories, October–November 2026](assets/activity.svg)
 
-</details>
+[Portfolio commit](https://github.com/saharshwadekar/Portfolio/commit/43b8478675a5c418ca33343029be2069b90c306b) · [pinreach commit](https://github.com/saharshwadekar/pinreach/commit/8db1b1b8222d87ae1cfa96292d84b11ad85d9711) · [ExcelToSalesforce commit](https://github.com/saharshwadekar/ExcelToSalesforce/commit/2998224d0430a456901b99d60bee451134f9bdbf)
 
 <img src="assets/divider.svg" width="100%" alt="">
