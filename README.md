@@ -38,7 +38,7 @@ const saharsh = {
 ## GitHub activity
 
 <!-- activity:start -->
-![Recent public activity](https://readme-typing-svg.demolab.com?font=monospace&size=16&duration=2500&pause=1200&color=538A77&width=660&lines=2026-11-21+%C2%B7+Pushed+code+to+Portfolio)
+![Recent public activity](https://readme-typing-svg.demolab.com?font=monospace&size=16&duration=2500&pause=1200&color=538A77&width=660&lines=2026-11-26+%C2%B7+Pushed+code+to+Portfolio;2026-11-21+%C2%B7+Pushed+code+to+Portfolio)
 <!-- activity:end -->
 
 <img src="assets/divider.svg" width="100%" alt="">
